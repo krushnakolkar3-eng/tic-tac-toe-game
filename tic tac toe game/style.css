@@ -1,0 +1,33 @@
+.heading{
+    justify-content: center;
+    text-align: center;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: #ffffc7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    border-radius: 0.5cm;
+    cursor: pointer;
+
+}
+.reset-btn{
+   height: 30px;
+   width: 70px;
+   display: block;
+   margin: 0 auto;
+   margin-top: 20px;
+}
